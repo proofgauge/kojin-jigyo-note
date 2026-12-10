@@ -1,0 +1,9 @@
+{
+ "tool": "kojin",
+ "zip": [
+  [
+   "examples/demo-household.json",
+   "examples/練習用の家族（架空）.json"
+  ]
+ ]
+}

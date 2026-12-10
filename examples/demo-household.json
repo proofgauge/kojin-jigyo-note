@@ -1,0 +1,354 @@
+{
+ "app": "shinkoku-note",
+ "schemaVersion": 1,
+ "id": "v-demo",
+ "madeBy": "kojin",
+ "people": [
+  {
+   "id": "p2",
+   "label": "わたし",
+   "name": "試験 一朗",
+   "relation": "self",
+   "birthYear": 1980
+  },
+  {
+   "id": "p3",
+   "label": "友だち（少額）",
+   "name": "試験 里子",
+   "relation": "self",
+   "birthYear": 1992
+  },
+  {
+   "id": "p4",
+   "label": "友だち（控除あり）",
+   "name": "試験 大地",
+   "relation": "self",
+   "birthYear": 1975
+  }
+ ],
+ "filings": {
+  "2026": {
+   "p2": {
+    "profile": {
+     "pension": false,
+     "salary": false,
+     "business": true,
+     "medical": true,
+     "housing": false,
+     "hasMyna": null,
+     "device": null,
+     "submit": null
+    },
+    "sogo": null,
+    "sogoManual": false,
+    "nencho": null,
+    "salaryIncome": null,
+    "otherIncome": null,
+    "medical": [],
+    "transport": [],
+    "selfmed": [],
+    "selfmedEffort": {
+     "kinds": [],
+     "issuer": ""
+    },
+    "pension": [],
+    "socialIns": [
+     {
+      "id": "s5",
+      "kind": "kokuho",
+      "how": "direct",
+      "amount": 210000,
+      "note": "国民健康保険（口座振替）"
+     }
+    ],
+    "documents": [
+     {
+      "id": "d6",
+      "kind": "売上・経費の記録（帳簿・明細ノートなど）",
+      "owner": "p2",
+      "issuer": "",
+      "form": "paper",
+      "location": "",
+      "received": null,
+      "note": ""
+     }
+    ],
+    "business": {
+     "year": 2026,
+     "income": [
+      {
+       "id": "b7",
+       "account": "売上",
+       "amount": 3200000
+      },
+      {
+       "id": "b8",
+       "account": "雑収入",
+       "amount": 8000
+      }
+     ],
+     "expenses": [
+      {
+       "id": "b9",
+       "account": "通信費",
+       "amount": 96000
+      },
+      {
+       "id": "b10",
+       "account": "地代家賃",
+       "amount": 360000
+      },
+      {
+       "id": "b11",
+       "account": "外注費",
+       "amount": 520000
+      },
+      {
+       "id": "b12",
+       "account": "消耗品費",
+       "amount": 140000
+      },
+      {
+       "id": "b13",
+       "account": "旅費交通費",
+       "amount": 72000
+      },
+      {
+       "id": "b14",
+       "account": "ソフトウェア利用料",
+       "amount": 62000
+      }
+     ],
+     "allocation_note": "家賃は仕事部屋の分として30%（架空の例）",
+     "map": {}
+    },
+    "result": {
+     "method": null,
+     "filedOn": null,
+     "refund": null,
+     "memo": ""
+    },
+    "memo": "",
+    "locked": false,
+    "guidePrinted": false,
+    "salaries": [],
+    "zatsuWork": [],
+    "noWork": false,
+    "retired": null,
+    "pensionAllWithheld": null,
+    "ippon": {},
+    "docChecks": {},
+    "furusato": [],
+    "housing": null,
+    "juminHow": null
+   },
+   "p3": {
+    "profile": {
+     "pension": false,
+     "salary": false,
+     "business": true,
+     "medical": true,
+     "housing": false,
+     "hasMyna": null,
+     "device": null,
+     "submit": null
+    },
+    "sogo": null,
+    "sogoManual": false,
+    "nencho": null,
+    "salaryIncome": null,
+    "otherIncome": null,
+    "medical": [],
+    "transport": [],
+    "selfmed": [],
+    "selfmedEffort": {
+     "kinds": [],
+     "issuer": ""
+    },
+    "pension": [],
+    "socialIns": [],
+    "documents": [],
+    "business": {
+     "year": 2026,
+     "income": [
+      {
+       "id": "b7",
+       "account": "売上",
+       "amount": 800000
+      }
+     ],
+     "expenses": [
+      {
+       "id": "b9",
+       "account": "通信費",
+       "amount": 36000
+      },
+      {
+       "id": "b10",
+       "account": "消耗品費",
+       "amount": 48000
+      },
+      {
+       "id": "b11",
+       "account": "旅費交通費",
+       "amount": 20000
+      }
+     ],
+     "allocation_note": "",
+     "map": {}
+    },
+    "result": {
+     "method": null,
+     "filedOn": null,
+     "refund": null,
+     "memo": ""
+    },
+    "memo": "",
+    "locked": false,
+    "guidePrinted": false,
+    "salaries": [],
+    "zatsuWork": [],
+    "noWork": false,
+    "retired": null,
+    "pensionAllWithheld": null,
+    "ippon": {},
+    "docChecks": {},
+    "furusato": [],
+    "housing": null,
+    "juminHow": null
+   },
+   "p4": {
+    "profile": {
+     "pension": false,
+     "salary": false,
+     "business": true,
+     "medical": true,
+     "housing": false,
+     "hasMyna": null,
+     "device": null,
+     "submit": null
+    },
+    "sogo": null,
+    "sogoManual": false,
+    "nencho": null,
+    "salaryIncome": null,
+    "otherIncome": null,
+    "medical": [
+     {
+      "id": "m15",
+      "patient": "p4",
+      "payee": "みどり市民病院（架空）",
+      "cats": {
+       "treat": true
+      },
+      "paid": 180000,
+      "reimbursed": 0,
+      "date": "2026-09-02",
+      "docId": null,
+      "note": "",
+      "catGuessed": false
+     }
+    ],
+    "transport": [],
+    "selfmed": [],
+    "selfmedEffort": {
+     "kinds": [],
+     "issuer": ""
+    },
+    "pension": [],
+    "socialIns": [],
+    "documents": [],
+    "business": {
+     "year": 2026,
+     "income": [
+      {
+       "id": "b7",
+       "account": "売上",
+       "amount": 4800000
+      }
+     ],
+     "expenses": [
+      {
+       "id": "b9",
+       "account": "仕入高",
+       "amount": 1500000
+      },
+      {
+       "id": "b10",
+       "account": "地代家賃",
+       "amount": 600000
+      },
+      {
+       "id": "b11",
+       "account": "水道光熱費",
+       "amount": 120000
+      },
+      {
+       "id": "b12",
+       "account": "通信費",
+       "amount": 84000
+      },
+      {
+       "id": "b13",
+       "account": "消耗品費",
+       "amount": 90000
+      }
+     ],
+     "allocation_note": "",
+     "map": {}
+    },
+    "result": {
+     "method": null,
+     "filedOn": null,
+     "refund": null,
+     "memo": ""
+    },
+    "memo": "",
+    "locked": false,
+    "guidePrinted": false,
+    "salaries": [],
+    "zatsuWork": [],
+    "noWork": false,
+    "retired": null,
+    "pensionAllWithheld": null,
+    "ippon": {},
+    "docChecks": {},
+    "furusato": [
+     {
+      "id": "u16",
+      "city": "あおぞら町（架空）",
+      "amount": 50000,
+      "onestop": false
+     },
+     {
+      "id": "u17",
+      "city": "ひかり村（架空）",
+      "amount": 30000,
+      "onestop": false
+     }
+    ],
+    "housing": "first",
+    "juminHow": null
+   }
+  }
+ },
+ "payees": [
+  "みどり市民病院（架空）"
+ ],
+ "trash": [],
+ "settings": {
+  "year": 2026,
+  "filer": "p2",
+  "role": "business",
+  "mask": {
+   "mynumber": "all",
+   "secret": "all",
+   "card": "keep4"
+  },
+  "bigText": false,
+  "showAll": false,
+  "warnedShared": false,
+  "guideDetail": "short",
+  "split04": true
+ }
+}
